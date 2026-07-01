@@ -10,5 +10,6 @@ dependencies = [
     "llama-index-embeddings-cohere>=0.8.0",
     "llama-index-vector-stores-milvus>=1.1.0",
     "passlib[bcrypt]>=1.7.4",
+    "pymongo>=4.17.0",
     "redis>=8.0.1",
 ]
